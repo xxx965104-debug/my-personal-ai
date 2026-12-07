@@ -205,4 +205,4 @@ def main(page: ft.Page):
         ft.Row([msg_box, ft.IconButton(ft.Icons.SEND, icon_color="#38bdf8", on_click=send_click)]),
     )
 
-ft.app(main)
+ft.run(main)
